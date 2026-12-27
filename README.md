@@ -50,6 +50,11 @@ Splits a goal into a task graph for 9 specialist agents, with RAG, long-term mem
 
 `FastAPI` `LangGraph` `ChromaDB` `Gemini` `Redis` `React`
 
+### ✈️ [Airport Digital Twin](https://github.com/mandar-1dev/Airport-Management)
+An airport operations simulator that models scheduling, gate assignment and passenger flow as a tick-based state machine, with predictive and anomaly analytics on top.
+
+`Python` `Streamlit` `SQLite` `Scikit-learn` `Pandas` `Plotly`
+
 ### More work
 
 | Project | What it does | Stack |
@@ -57,7 +62,6 @@ Splits a goal into a task graph for 9 specialist agents, with RAG, long-term mem
 | [PayFlow](https://github.com/mandar-1dev/PayFlow) | Payment-processing simulation with retries, dead-letter queues and the outbox pattern | Go, Kafka, PostgreSQL, Redis |
 | [Cinema Seat Booking](https://github.com/mandar-1dev/cinema-seat-booking) | Hold, confirm and release flow where exactly one booking wins under concurrent claims | Go, Redis |
 | [AI Finance Controller](https://github.com/mandar-1dev/finance-controller) | Settlement reconciliation with deterministic matching and an LLM second opinion | Go, Gemini |
-| [Airport Digital Twin](https://github.com/mandar-1dev/Airport-Management) | Tick-based airport operations simulator with anomaly analytics | Python, Streamlit, Scikit-learn |
 | [AI Sketch-to-Animation](https://github.com/mandar-1dev/animation-creator) | Turns hand-drawn sketches into animations | FastAPI, OpenCV, Gemini Vision |
 
 ## Tech stack
